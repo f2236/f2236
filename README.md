@@ -4,6 +4,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/adnan-hussain-520a21263)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge)](https://f2236.github.io/About_Me/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/f2236)
+[![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium)](https://medium.com/@f223696)
 </div>
 
 ## Engineering with purpose
@@ -20,6 +21,25 @@ I'm Adnan Hussain, a software engineer focused on building practical application
 | Automation | [Selenium Web Automation](https://github.com/f2236/Selenium-Web-Automation) · [REST API Testing](https://github.com/f2236/REST-API-Testing) |
 | Quality engineering | [Mobile Test Automation](https://github.com/f2236/Mobile-Test-Automation-Appium) |
 | DevOps | [Containerized Three-Tier Application](https://github.com/f2236/docker-kubernetes-3tier-web-app) · [Terraform & Jenkins](https://github.com/f2236/Terraform-Jenkins-Automation) |
+
+## ✍️ Technical writing & applied AI
+
+<div align="center">
+
+[![Medium](https://img.shields.io/badge/Medium-Read%20my%20articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@f223696)
+![Articles](https://img.shields.io/badge/Featured%20articles-5-0891B2?style=for-the-badge)
+
+</div>
+
+I document hands-on experiments in generative AI, machine learning and data science — from model architecture to practical implementation.
+
+| Technical article | Focus |
+| --- | --- |
+| [Building a Diffusion Model (DDPM) from Scratch](https://medium.com/@f223696/building-a-diffusion-model-ddpm-from-scratch-to-generate-faces-a-complete-guide-e2c673759a56) | Diffusion · Time-conditioned U-Net · Face generation |
+| [Engineering Realism from Noise: DCGAN & WGAN-GP](https://medium.com/@f223696/engineering-realism-from-noise-a-deep-dive-into-dcgan-and-wgan-gp-8416e5f3c543) | Generative models · Training · FID evaluation |
+| [Automating Research Paper Categorization](https://medium.com/@f223696/automating-research-paper-categorization-using-hugging-face-and-google-colabs-gpu-ba6c65aa8a67) | NLP · Hugging Face · GPU inference |
+| [Dual-Mode Streamlit Dashboard: Deepfakes & Software Defects](https://medium.com/@f223696/building-a-dual-mode-streamlit-dashboard-for-urdu-audio-deepfake-detection-and-software-defect-774c48685f8f) | Audio ML · Defect prediction · Streamlit |
+| [The Hidden Patterns in Disease](https://medium.com/@f223696/the-hidden-patterns-in-disease-how-machine-learning-reveals-what-doctors-might-miss-8827b3a4abcf) | Exploratory health data analysis · Machine learning |
 
 ## Engineering toolkit
 
