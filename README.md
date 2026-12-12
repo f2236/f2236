@@ -14,12 +14,12 @@ I'm Adnan Hussain, a software engineer focused on building practical application
 
 | Area | Projects |
 | --- | --- |
-| Applied AI | [VisionGuard](https://github.com/f2236/VisionGuard) · [Intelligent Book Assistant](https://github.com/f2236/Intelligent-Book-Assistant-RAG) |
-| Multi-agent systems | [UAV Optimization](https://github.com/f2236/Multi_agent_system) |
-| Application development | [Fix My Hostel](https://github.com/f2236/FIX_MY_HOSTEL) · [Multilingual Text Editor](https://github.com/f2236/Multilingual-Text-Editor) |
-| Automation | [ClientHunter AI](https://github.com/f2236/ClientHunter-AI) · [Freelance Finder](https://github.com/f2236/Freelance-Finder) |
+| Applied AI | [VisionGuard](https://github.com/f2236/VisionGuard) · [Audio Deepfake & Defect Detection](https://github.com/f2236/Deepfake-and-Defect-Detection) · [Research Paper Classification](https://github.com/f2236/Research-Paper-Classification) |
+| Multi-agent systems | [UAV Optimization](https://github.com/f2236/Multi-Agent-UAV-Optimization) |
+| Application development | [Fix My Hostel](https://github.com/f2236/FIX_MY_HOSTEL) · [Course Registration](https://github.com/f2236/Course-Registration-System) · [NeuroNest (student wellness platform)](https://github.com/f2236/Intelligent-Book-Assistant-RAG) |
+| Automation | [Selenium Web Automation](https://github.com/f2236/Selenium-Web-Automation) · [REST API Testing](https://github.com/f2236/REST-API-Testing) |
 | Quality engineering | [Mobile Test Automation](https://github.com/f2236/Mobile-Test-Automation-Appium) |
-| DevOps | [Containerized Three-Tier Application](https://github.com/f2236/docker-kubernetes-3tier-web-app) |
+| DevOps | [Containerized Three-Tier Application](https://github.com/f2236/docker-kubernetes-3tier-web-app) · [Terraform & Jenkins](https://github.com/f2236/Terraform-Jenkins-Automation) |
 
 ## Engineering toolkit
 
